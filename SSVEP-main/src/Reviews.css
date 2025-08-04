@@ -1,0 +1,162 @@
+/* Container */
+.reviews-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* Input and Textarea */
+.input-field,
+.textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.input-field:focus,
+.textarea:focus {
+  border-color: #ffaa00;
+  outline: none;
+}
+
+/* Stars */
+.star-row {
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+.star {
+  font-size: 34px;
+  cursor: pointer;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.star.selected {
+  color: gold;
+}
+
+/* Submit Button */
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(to right, #ff9900, #ffaa00);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(to right, #ffaa00, #ff9900);
+}
+
+/* Divider */
+.divider {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* Review Section */
+.avg-rating {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.no-reviews {
+  text-align: center;
+  color: #888;
+}
+
+/* Individual Review */
+.review {
+  background-color: #f9f9f9;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.review-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #222;
+}
+
+.review-rating {
+  font-size: 1rem;
+  color: #ffb400;
+}
+
+.review-comment {
+  font-style: italic;
+  color: #444;
+}
+
+/* Footer Styling */
+.review-footer {
+  background: linear-gradient(135deg,gold, black);
+  padding: 20px 0;
+  margin-top: 40px;
+  text-align: center;
+  margin-top: 8.9%;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.footer-links a {
+  color: white;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffaa00;
+}
+
+.footer-links span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+}
